@@ -124,8 +124,8 @@ def _ejecutar_seguimiento_sat():
             )
 
         ahora_mx = datetime.now(ZoneInfo("America/Mexico_City")).date()
-        hoy_fiscal = (ahora_mx - timedelta(days=4)).isoformat()
-        ayer_fiscal = (ahora_mx - timedelta(days=5)).isoformat()
+        hoy_fiscal = (ahora_mx - timedelta(days=1)).isoformat()  # Día anterior (operación principal)
+        ayer_fiscal = (ahora_mx - timedelta(days=2)).isoformat()
 
         # 3. Consultar pendientes y descargar ZIPs listos
         subprocess.run(
